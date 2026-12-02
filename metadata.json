@@ -1,0 +1,6 @@
+{
+  "name": "Dermaplast | Dr. Tariq Hospital",
+  "description": "Welcome to Dermaplast — Dr. Tariq Hospital, Bahrain. Plastic, Aesthetic and Laser Surgery by Dr. Tariq Saeed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
